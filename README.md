@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://orthex.xyz"><b>Website</b></a> ·
   <a href="https://github.com/orthex-code/orthex"><b>Repository</b></a> ·
   <a href="https://www.npmjs.com/package/orthex-code"><b>npm</b></a> ·
   <a href="https://github.com/orthex-code/orthex/releases/latest"><b>Download for Windows</b></a>
@@ -17,7 +18,7 @@
 
 ---
 
-**What it does:** reads, edits and tests your project with your own model key (Anthropic, OpenAI, Google, OpenRouter or a local Ollama model). Keys stay on your machine. Access is for $ORTHEX holders, checked with one wallet signature: no gas, no approval.
+**What it does:** reads, edits and tests your project with your own model key (Anthropic, OpenAI, Google, OpenRouter or a local Ollama model). Keys stay on your machine. Access is for $ORTHEX holders on Robinhood Chain, checked with one wallet signature: no gas, no approval.
 
 ```bash
 npm install -g orthex-code
